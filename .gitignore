@@ -1,0 +1,8 @@
+# Exclude document files
+*.docx
+*.doc
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
